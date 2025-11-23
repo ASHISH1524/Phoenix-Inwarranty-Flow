@@ -1,0 +1,65 @@
+{
+	"info": {
+		"_postman_id": "ac7b8a6a-01e9-464f-8e92-7e2d44dadda5",
+		"name": "Global Usage Collection Example",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "46475579",
+		"_collection_link": "https://api333-3260.postman.co/workspace/dbc2e274-4200-4bc1-b3d9-eac6794dd638/collection/46475579-ac7b8a6a-01e9-464f-8e92-7e2d44dadda5?action=share&source=collection_link&creator=46475579"
+	},
+	"item": [
+		{
+			"name": "New Request",
+			"event": [
+				{
+					"listen": "prerequest",
+					"script": {
+						"exec": [
+							"console.log(pm.globals.get(\"DEMO-KEY\"))"
+						],
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {}
+					}
+				}
+			],
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://www.google.com",
+					"protocol": "https",
+					"host": [
+						"www",
+						"google",
+						"com"
+					]
+				}
+			},
+			"response": []
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	]
+}
